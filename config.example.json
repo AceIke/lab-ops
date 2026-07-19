@@ -1,0 +1,10 @@
+{
+  "host": "your.server.ip.or.hostname",
+  "user": "your_ssh_username",
+  "conda_base": "/home/your_username/anaconda3",
+  "ssh_timeout": 15,
+  "default_min_free_mb": 2048,
+  "remote_base_dirs": [
+    "/home/your_username/your_project_dir"
+  ]
+}
